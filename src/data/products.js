@@ -15,13 +15,13 @@ import id2 from '../assets/id2.jpg'
 export const CATEGORIES = ['All', 'T-Shirts', 'Mugs', 'ID Cards']
 
 export const PRODUCTS = [
-  { id: 'ts-1', name: 'Splatter graphic hoodie tee', category: 'T-Shirts', price: 24.0, image: tshirt1 },
-  { id: 'ts-2', name: 'Tropical parrot print tee', category: 'T-Shirts', price: 22.0, image: tshirt2 },
-  { id: 'ts-3', name: 'Illustrated back-print tee', category: 'T-Shirts', price: 26.0, image: tshirt3 },
-  { id: 'ts-4', name: 'Minimal blank fit tee', category: 'T-Shirts', price: 18.0, image: tshirt4 },
-  { id: 'mg-1', name: 'Bicycle coffee mug', category: 'Mugs', price: 14.0, image: mug1 },
-  { id: 'mg-2', name: 'The most beautiful time mug', category: 'Mugs', price: 15.0, image: mug2 },
-  { id: 'mg-3', name: 'Make things happen mug', category: 'Mugs', price: 15.0, image: mug3 },
-  { id: 'id-1', name: 'Lanyard ID badge', category: 'ID Cards', price: 6.0, image: id1 },
-  { id: 'id-2', name: 'Conference lanyard set', category: 'ID Cards', price: 5.5, image: id2 },
+  { id: 'ts-1', name: 'Splatter graphic hoodie tee', category: 'T-Shirts', price: 1299.0, image: tshirt1 },
+  { id: 'ts-2', name: 'Tropical parrot print tee', category: 'T-Shirts', price: 999.0, image: tshirt2 },
+  { id: 'ts-3', name: 'Illustrated back-print tee', category: 'T-Shirts', price: 1399.0, image: tshirt3 },
+  { id: 'ts-4', name: 'Minimal blank fit tee', category: 'T-Shirts', price: 799.0, image: tshirt4 },
+  { id: 'mg-1', name: 'Bicycle coffee mug', category: 'Mugs', price: 399.0, image: mug1 },
+  { id: 'mg-2', name: 'The most beautiful time mug', category: 'Mugs', price: 429.0, image: mug2 },
+  { id: 'mg-3', name: 'Make things happen mug', category: 'Mugs', price: 449.0, image: mug3 },
+  { id: 'id-1', name: 'Lanyard ID badge', category: 'ID Cards', price: 149.0, image: id1 },
+  { id: 'id-2', name: 'Conference lanyard set', category: 'ID Cards', price: 129.0, image: id2 },
 ]

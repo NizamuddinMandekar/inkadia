@@ -1,5 +1,6 @@
 import { motion } from 'framer-motion'
 import { ArrowRight } from 'lucide-react'
+import { Link } from 'react-router-dom'
 import hero from '../assets/hero.jpg'
 import mug2 from '../assets/mug2.jpg'
 import tshirt2 from '../assets/tshirt2.jpg'
@@ -48,18 +49,18 @@ export default function Hero() {
             transition={{ duration: 0.6, delay: 0.3 }}
             className="mt-9 flex flex-wrap items-center gap-4"
           >
-            <a
-              href="#contact"
+            <Link
+              to="/contact"
               className="btn-gradient inline-flex items-center gap-2 text-white text-sm font-medium px-6 py-3.5 rounded-full hover:opacity-90 transition-opacity"
             >
               Get quote <ArrowRight className="w-4 h-4" />
-            </a>
-            <a
-              href="#products"
+            </Link>
+            <Link
+              to="/products"
               className="inline-flex items-center gap-2 text-white text-sm font-medium px-6 py-3.5 rounded-full border border-white/15 hover:bg-white/5 transition-colors"
             >
               View products
-            </a>
+            </Link>
           </motion.div>
         </div>
 

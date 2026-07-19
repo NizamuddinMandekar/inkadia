@@ -5,8 +5,8 @@ import Reveal from './Reveal.jsx'
 
 const INFO = [
   { icon: Mail, label: 'hello@inkadia.com' },
-  { icon: Phone, label: '+1 (415) 555-0192' },
-  { icon: MapPin, label: '48 Foundry Lane, Portland, OR' },
+  { icon: Phone, label: '+91 98765 43210' },
+  { icon: MapPin, label: 'Level 5, Phoenix Mills, Lower Parel, Mumbai, Maharashtra 400013' },
 ]
 
 export default function Contact() {
@@ -39,7 +39,7 @@ export default function Contact() {
           <h2 className="text-3xl md:text-4xl font-bold max-w-md">Tell us what you're printing</h2>
           <p className="mt-4 text-white/60 max-w-sm">
             Share a few details and we'll get back with a quote within one
-            business day.
+            working day.
           </p>
 
           <div className="mt-10 space-y-4">
@@ -82,7 +82,7 @@ export default function Contact() {
                 value={form.email}
                 onChange={onChange}
                 required
-                placeholder="name@company.com"
+                placeholder="name@company.in"
                 className="w-full bg-white/5 border border-white/10 rounded-lg px-4 py-3 text-sm outline-none focus:border-fuchsia-400/50 transition-colors"
               />
             </div>
@@ -120,7 +120,7 @@ export default function Contact() {
                   exit={{ opacity: 0 }}
                   className="text-sm text-emerald-400 text-center"
                 >
-                  Request sent. We'll reply within one business day.
+                  Request sent. We'll reply within one working day.
                 </motion.p>
               )}
             </AnimatePresence>

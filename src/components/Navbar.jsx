@@ -1,14 +1,15 @@
 import { useState, useEffect } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { Printer, Menu, X } from 'lucide-react'
+import { NavLink, Link } from 'react-router-dom'
 
 const LINKS = [
-  { label: 'Home', href: '#home' },
-  { label: 'About', href: '#about' },
-  { label: 'Products', href: '#products' },
-  { label: 'Gallery', href: '#gallery' },
-  { label: 'Reviews', href: '#reviews' },
-  { label: 'Contact', href: '#contact' },
+  { label: 'Home', to: '/' },
+  { label: 'About', to: '/about' },
+  { label: 'Products', to: '/products' },
+  { label: 'Gallery', to: '/gallery' },
+  { label: 'Reviews', to: '/reviews' },
+  { label: 'Contact', to: '/contact' },
 ]
 
 export default function Navbar() {
@@ -28,27 +29,34 @@ export default function Navbar() {
       }`}
     >
       <nav className="max-w-7xl mx-auto flex items-center justify-between px-6 py-4">
-        <a href="#home" className="flex items-center gap-2 text-lg font-semibold tracking-tight">
+        <Link to="/" className="flex items-center gap-2 text-lg font-semibold tracking-tight">
           <Printer className="w-5 h-5 text-fuchsia-400" />
           <span>Inkadia</span>
-        </a>
+        </Link>
 
         <ul className="hidden md:flex items-center gap-8 text-sm text-white/70">
           {LINKS.map((l) => (
-            <li key={l.href}>
-              <a href={l.href} className="hover:text-white transition-colors">
+            <li key={l.to}>
+              <NavLink
+                to={l.to}
+                className={({ isActive }) =>
+                  isActive
+                    ? 'text-white transition-colors'
+                    : 'hover:text-white transition-colors'
+                }
+              >
                 {l.label}
-              </a>
+              </NavLink>
             </li>
           ))}
         </ul>
 
-        <a
-          href="#contact"
+        <Link
+          to="/contact"
           className="hidden md:inline-flex btn-gradient text-white text-sm font-medium px-5 py-2.5 rounded-full hover:opacity-90 transition-opacity"
         >
           Get quote
-        </a>
+        </Link>
 
         <button
           className="md:hidden text-white"
@@ -70,23 +78,25 @@ export default function Navbar() {
           >
             <ul className="flex flex-col gap-1 px-6 py-4">
               {LINKS.map((l) => (
-                <li key={l.href}>
-                  <a
-                    href={l.href}
+                <li key={l.to}>
+                  <NavLink
+                    to={l.to}
                     onClick={() => setOpen(false)}
-                    className="block py-2 text-white/80 hover:text-white"
+                    className={({ isActive }) =>
+                      `${isActive ? 'text-white' : 'text-white/80 hover:text-white'} block py-2`
+                    }
                   >
                     {l.label}
-                  </a>
+                  </NavLink>
                 </li>
               ))}
-              <a
-                href="#contact"
+              <Link
+                to="/contact"
                 onClick={() => setOpen(false)}
                 className="mt-2 inline-flex justify-center btn-gradient text-white text-sm font-medium px-5 py-2.5 rounded-full"
               >
                 Get quote
-              </a>
+              </Link>
             </ul>
           </motion.div>
         )}

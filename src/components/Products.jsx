@@ -1,6 +1,7 @@
 import { useMemo, useState } from 'react'
 import { motion, AnimatePresence } from 'framer-motion'
 import { ShoppingBag } from 'lucide-react'
+import { Link } from 'react-router-dom'
 import Reveal from './Reveal.jsx'
 import { CATEGORIES, PRODUCTS } from '../data/products.js'
 
@@ -63,13 +64,13 @@ export default function Products() {
                     <h3 className="font-medium">{p.name}</h3>
                   </div>
                   <div className="text-right">
-                    <p className="text-sm text-white/50 mb-1">${p.price.toFixed(2)}</p>
-                    <a
-                      href="#contact"
+                    <p className="text-sm text-white/50 mb-1">₹{p.price.toFixed(2)}</p>
+                    <Link
+                      to="/contact"
                       className="inline-flex items-center gap-1 text-xs text-fuchsia-300 hover:text-fuchsia-200"
                     >
                       <ShoppingBag className="w-3.5 h-3.5" /> Quote
-                    </a>
+                    </Link>
                   </div>
                 </div>
               </motion.div>

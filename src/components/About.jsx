@@ -15,7 +15,7 @@ const FEATURES = [
   {
     icon: Truck,
     title: 'Fast turnaround',
-    text: 'Most orders leave the workshop within 3 to 5 business days, bulk orders included.',
+    text: 'Most orders leave the workshop within 3 to 5 working days, bulk orders included.',
   },
 ]
 
